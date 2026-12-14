@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="696" height="696" viewBox="0 0 696 696" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="drive-time rings" clip-path="url(#clip0_0_209)">
+<path id="Vector" d="M348 678C530.254 678 678 530.254 678 348C678 165.746 530.254 18 348 18C165.746 18 18 165.746 18 348C18 530.254 165.746 678 348 678Z" fill="#7FD958" fill-opacity="0.1" stroke="#112702" stroke-opacity="0.35"/>
+<path id="Vector_2" d="M348 568C469.503 568 568 469.503 568 348C568 226.497 469.503 128 348 128C226.497 128 128 226.497 128 348C128 469.503 226.497 568 348 568Z" fill="#7FD958" fill-opacity="0.14" stroke="#112702" stroke-opacity="0.35"/>
+<path id="Vector_3" d="M348 458C408.751 458 458 408.751 458 348C458 287.249 408.751 238 348 238C287.249 238 238 287.249 238 348C238 408.751 287.249 458 348 458Z" fill="#7FD958" fill-opacity="0.22" stroke="#112702" stroke-opacity="0.35"/>
+<path id="Vector_4" d="M0 348H696" stroke="#112702" stroke-opacity="0.15"/>
+<path id="Vector_5" d="M348 0V696" stroke="#112702" stroke-opacity="0.15"/>
+<path id="Vector_6" d="M348 360C354.627 360 360 354.627 360 348C360 341.373 354.627 336 348 336C341.373 336 336 341.373 336 348C336 354.627 341.373 360 348 360Z" fill="#112702"/>
+<path id="Vector_7" d="M348 353C350.761 353 353 350.761 353 348C353 345.239 350.761 343 348 343C345.239 343 343 345.239 343 348C343 350.761 345.239 353 348 353Z" fill="#7FD958"/>
+</g>
+<defs>
+<clipPath id="clip0_0_209">
+<rect width="696" height="696" fill="white"/>
+</clipPath>
+</defs>
+</svg>
